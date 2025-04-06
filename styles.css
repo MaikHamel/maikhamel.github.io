@@ -8,6 +8,7 @@
     --couleur-hover: #5c5545b5;
     --gris-olive-fonce: #bab39e;
     --swiper-theme-color: #8a8473;
+    --noir: #000000;
 }
 /*
 .backgroundmatter{
@@ -76,10 +77,11 @@ body{
 
 .text-projet, .text-projet-personnel, .text-propos {
     font-family: "Instrument Serif" ;
-    
+    transition: ease-in-out 0.3s;
     font-size: 55px;
     text-align: center;
     color:var(--gris-olive);
+    
     
 }
 .menu{
@@ -90,7 +92,8 @@ body{
     text-decoration: none;
 }
 .menu-projet, .menu-propos, .menu-projet-personnel{
-  
+    box-shadow: inset 0 0 0 0 var(--gris-olive-pale);
+    transition: ease-in-out 0.4s;
     border:  3px solid var(--gris-olive);
     border-left: none;
     border-right: none;
@@ -170,6 +173,7 @@ body{
 }
 */
 
+
 .menu-projet:active{
   
     background-color: var(--lin-satine);
@@ -242,7 +246,7 @@ body{
         grid-area: c;
         display:flex;
         flex-direction: column;
-        justify-content: flex-end;
+        justify-content: center;
     }
     .text-prenom, .text-nom{
         
@@ -258,26 +262,56 @@ body{
         padding-right:8%;
     }
     .text-projet, .text-projet-personnel, .text-propos {
+        
         text-align: end;
         padding-right:20px;
         
         
     }
     .menu-projet:hover{
-  
+        .text-projet {
+            
+            color: var(--bois-de-printemps);
+            /*
+            text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+            */
+            
+            
+        }
+        box-shadow: inset 0 100px 0 0 var(--gris-olive-pale);
+        
+        
+        /*
         background-color: var(--gris-olive-pale);
+        */
     
     }
     
     .menu-propos:hover{
-      
+        .text-propos{
+            color: var(--bois-de-printemps);
+        }
+        
+        box-shadow: inset 0 100px 0 0 var(--gris-olive-pale);
+        
+        /*
         background-color: var(--gris-olive-pale);
+        */
+        
     
     }
     
     .menu-projet-personnel:hover{
+        .text-projet-personnel{
+            color: var(--bois-de-printemps);
+
+        }
+
+        box-shadow: inset 0 100px 0 0 var(--gris-olive-pale);
       
+        /*
         background-color: var(--gris-olive-pale);
+        */
     
     }
 
